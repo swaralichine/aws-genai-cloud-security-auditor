@@ -289,8 +289,6 @@ This project is licensed under the MIT License.
 
 **Swarali Chine**
 
-MS Computer Science — Arizona State University
-
 Senior Technical Support Engineer | AWS | Cloud Security | Generative AI | Python
 
 LinkedIn: https://www.linkedin.com/in/swaralichine/
